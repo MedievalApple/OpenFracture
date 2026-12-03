@@ -50,6 +50,11 @@ public class Fracture : MonoBehaviour
         this.ComputeFracture();
     }
 
+    public void CauseFractureSilent()
+    {
+        this.ComputeFracture();
+    }
+
     void OnValidate()
     {
         if (this.transform.parent != null)
